@@ -1,0 +1,143 @@
+{
+  "username": "Utkarsh3127",
+  "headerName": "UTKARSH",
+  "fullName": "Utkarsh Shrivastava",
+  "role": "Final-year CS student who builds real-time web apps and NLP tools",
+  "location": "Jaipur, India",
+  "avatar": {
+    "file": "profile/avatar.jpg",
+    "crop": {
+      "left": 462,
+      "top": 6,
+      "size": 336
+    },
+    "grid": 72,
+    "blur": 0.3,
+    "range": 0.45,
+    "gamma": 1.0,
+    "sharp": 4.0,
+    "cutBottom": 0.92
+  },
+  "about": [
+    {
+      "message": "solving DSA problems on LeetCode and CodeChef",
+      "date": "ongoing"
+    },
+    {
+      "message": "built SameWave, a room where friends listen to music in sync",
+      "date": "2025"
+    },
+    {
+      "message": "built Rankraft, an NLP resume analyser that finds skill gaps",
+      "date": "2025"
+    },
+    {
+      "message": "helped run developer workshops as a GDSC member",
+      "date": "2023-24"
+    },
+    {
+      "message": "init: B.Tech CSE at JECRC University, Jaipur",
+      "date": "2023"
+    }
+  ],
+  "stack": [
+    "C",
+    "C++",
+    "Python",
+    "Java",
+    "JavaScript",
+    "SQL",
+    "HTML5",
+    "CSS3",
+    "Node.js",
+    "Express.js",
+    "MongoDB",
+    "Socket.IO",
+    "Git",
+    "GitHub",
+    "Vercel",
+    "Streamlit"
+  ],
+  "projects": [
+    {
+      "name": "Rankraft",
+      "url": "https://github.com/Utkarsh3127?tab=repositories",
+      "description": "AI resume analyser that spots missing keywords and skill gaps, with friendly visual feedback.",
+      "language": "Python",
+      "tags": [
+        "NLP",
+        "Streamlit",
+        "Flask"
+      ]
+    },
+    {
+      "name": "SameWave",
+      "url": "https://github.com/Utkarsh3127?tab=repositories",
+      "description": "Private rooms where long-distance friends listen to music together, perfectly in sync.",
+      "language": "JavaScript",
+      "tags": [
+        "Node.js",
+        "Socket.IO",
+        "Express"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/Utkarsh3127",
+      "icon": "github"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://linkedin.com/in/utkarshshrivastava01",
+      "icon": "linkedin"
+    }
+  ],
+  "theme": {
+    "dark": {
+      "card": "#0A1020",
+      "border": "#1B2A47",
+      "text": "#EAF2FF",
+      "muted": "#8FA3C4",
+      "squares": [
+        "#14203A",
+        "#123A7A",
+        "#1F6FEB",
+        "#38A8FF",
+        "#7DF9FF"
+      ],
+      "langs": [
+        "#7DF9FF",
+        "#38A8FF",
+        "#1F6FEB",
+        "#6C7BFF",
+        "#A78BFA",
+        "#5EEAD4",
+        "#3B4A66"
+      ]
+    },
+    "light": {
+      "card": "#F3F8FF",
+      "border": "#D3E2F7",
+      "text": "#0B1B33",
+      "muted": "#5A6F8F",
+      "squares": [
+        "#E3EDFA",
+        "#B9D4FA",
+        "#6FA8F5",
+        "#1F6FEB",
+        "#0B3A9E"
+      ],
+      "langs": [
+        "#0B3A9E",
+        "#1F6FEB",
+        "#38A8FF",
+        "#5B5FE0",
+        "#8B5CF6",
+        "#14B8A6",
+        "#9DB0CC"
+      ]
+    }
+  }
+}
