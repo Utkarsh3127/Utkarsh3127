@@ -239,6 +239,15 @@ async function faceLevels() {
   const dark = out.map((v, i) => (bg[i] ? (v >= 1 ? 1 : 0) : Math.max(1, 6 - v)));
   const cut = Math.round(N * (a.cutBottom ?? 0.9));
   for (let i = cut * N; i < N * N; i++) { out[i] = out[(cut - 1) * N + (i % N)]; dark[i] = dark[(cut - 1) * N + (i % N)]; }
+  // Fill the empty dots beside the chest so the shoulders end in one solid block.
+  const sTop = Math.round(N * (a.fillFrom ?? 0.76));
+  for (const arr of [out, dark]) {
+    for (let x = 0; x < N; x++) {
+      let base = 0;
+      for (let y = sTop - 1; y >= sTop - 6 && !base; y--) base = arr[y * N + x];
+      for (let y = sTop; y < N; y++) if (arr[y * N + x] === 0) arr[y * N + x] = base || 1;
+    }
+  }
   return { light: out, dark };
 }
 
