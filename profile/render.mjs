@@ -519,9 +519,10 @@ const parts = [
   { id: 'footer', w: '100%', alt: 'git push origin main: Everything up-to-date', build: footerCard },
 ];
 
+const ver = {};
 function imgMarkup(part, mode) {
   if (mode === 'readme') {
-    const pic = `<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/${part.id}-dark.svg"><img src="profile/cards/${part.id}-light.svg" width="${part.w}" alt="${esc(part.alt)}"></picture>`;
+    const pic = `<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/${part.id}-dark.svg?v=${ver[`${part.id}-dark`]}"><img src="profile/cards/${part.id}-light.svg?v=${ver[`${part.id}-light`]}" width="${part.w}" alt="${esc(part.alt)}"></picture>`;
     return part.href ? `<a href="${esc(part.href)}">${pic}</a>` : pic;
   }
   return `<img src="../cards/${part.id}-${mode}.svg" width="${part.w}" alt="${esc(part.alt)}">`;
@@ -546,6 +547,7 @@ for (const part of parts) {
     const card = await part.build(themes[mode], { faces });
     const svg = await card.svg();
     fs.writeFileSync(path.join(cardsDir, `${part.id}-${mode}.svg`), svg);
+    ver[`${part.id}-${mode}`] = crypto.createHash('md5').update(svg).digest('hex').slice(0, 8);
   }
 }
 fs.writeFileSync(path.join(root, 'README.md'), layout('readme') + '\n');
