@@ -238,7 +238,7 @@ async function faceLevels() {
   }
   const dark = out.map((v, i) => (bg[i] ? (v >= 1 ? 1 : 0) : Math.max(1, 6 - v)));
   const cut = Math.round(N * (a.cutBottom ?? 0.9));
-  for (let i = cut * N; i < N * N; i++) { out[i] = 0; dark[i] = 0; }
+  for (let i = cut * N; i < N * N; i++) { out[i] = out[(cut - 1) * N + (i % N)]; dark[i] = dark[(cut - 1) * N + (i % N)]; }
   return { light: out, dark };
 }
 
