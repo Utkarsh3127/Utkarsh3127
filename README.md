@@ -16,7 +16,7 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg?v=ac402611"><img src="profile/cards/streak-light.svg?v=25845cb9" width="100%" alt="Contribution graph for the last year with my longest streak highlighted"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg?v=0cd49942"><img src="profile/cards/streak-light.svg?v=27cf56a5" width="100%" alt="Contribution graph for the last year with my longest streak highlighted"></picture>
 </p>
 
 <p align="center">
